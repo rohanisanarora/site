@@ -1,0 +1,22 @@
+[
+  {
+    "title": "track title — original one",
+    "link": "https://www.google.com",
+    "genre": "original"
+  },
+  {
+    "title": "track title — original two",
+    "link": "https://www.google.com",
+    "genre": "original"
+  },
+  {
+    "title": "track title — cover",
+    "link": "https://www.google.com",
+    "genre": "cover"
+  },
+  {
+    "title": "track title — video",
+    "link": "https://www.google.com",
+    "genre": "video"
+  }
+]
